@@ -131,6 +131,24 @@ storage:
       path: /var/opt/flipt
 ```
 
+### Run on a remote host
+
+For a single instance on a VM, use the `local` storage backend and persist the
+Git repository on a host-mounted volume. Serve the editor and the HTTP
+evaluation API over authenticated HTTPS. For authentication within Flipt, see
+[Authentication](/v2/configuration/authentication).
+
+The [Weeny Cloud installer](https://weeny.cloud/deploy/flipt) runs Flipt v2 with
+this storage configuration and creates a private HTTPS URL. You need a Weeny
+Cloud account and a server.
+
+1. Install Flipt on your server and open the returned URL while signed in.
+2. Select **Continue to Dashboard**. In the default environment and namespace,
+   create a **Boolean** flag named **First release** with the key `first-release`.
+   Turn on **Default Value**, then select **Create**.
+3. Follow the [HTTP evaluation example](https://weeny.cloud/recipes/flipt#create-and-evaluate-the-first-flag)
+   to verify that the flag evaluates to `true`.
+
 ## Homebrew
 
 You can install Flipt v2 using [Homebrew](https://brew.sh/) on macOS and Linux.
