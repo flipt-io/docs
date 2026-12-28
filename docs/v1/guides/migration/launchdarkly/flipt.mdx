@@ -13,7 +13,7 @@ Flipt supports the OpenFeature standard which makes it easy to switch from Launc
 Continuing with the Node.js example from the previous section, you can replace the LaunchDarkly provider with the [Flipt provider](https://github.com/open-feature/js-sdk-contrib/tree/main/libs/providers/flipt) in your codebase:
 
 ```javascript
-import { FliptProvider } from "@openfeature/flipt";
+import { FliptProvider } from "@openfeature/flipt-provider";
 
 const provider = new FliptProvider("default", {
   url: "http://your.flipt.host",
