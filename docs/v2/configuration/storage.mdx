@@ -46,9 +46,10 @@ Flipt will periodically rebuild its state from the local disk every 10 seconds.
 
 ```yaml
 storage:
-  backend:
-    type: local
-    path: "."
+  default:
+    backend:
+      type: local
+      path: "."
 ```
 
 The above configuration will create a local storage backend with the identifier `default` and serve Flipt flag state from the current working directory.
@@ -63,8 +64,9 @@ This is useful for development and testing purposes where you don't want to pers
 
 ```yaml
 storage:
-  backend:
-    type: memory
+  default:
+    backend:
+      type: memory
 ```
 
 The above configuration will create a memory storage backend with the identifier `default` and serve Flipt flag state from an in-memory store.
